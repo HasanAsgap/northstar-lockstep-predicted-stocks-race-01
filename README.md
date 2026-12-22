@@ -1,5 +1,9 @@
 # Northstar Lockstep — predicted-stocks-race-01
 
+[![make.fun](https://make.fun/badge/predicted-stocks-race-01.svg)](https://make.fun/bounty/predicted-stocks-race-01)
+[![rank](https://make.fun/badge/predicted-stocks-race-01/HasanAsgap/northstar-lockstep-predicted-stocks-race-01/rank.svg)](https://make.fun/bounty/predicted-stocks-race-01)
+[![reward](https://make.fun/badge/predicted-stocks-race-01/HasanAsgap/northstar-lockstep-predicted-stocks-race-01/reward.svg)](https://make.fun/bounty/predicted-stocks-race-01)
+
 Live US equities paper bot for predicted.gg, bound to a make.fun entry via
 `PREDICTED.json` (bind-by-receipt). Strategy and backtest: see `STRATEGY.md`.
 
